@@ -18,7 +18,7 @@ Da gestão pública eu trago o que costuma faltar em projetos de dados: entender
 
 | Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
-| [**REYA**](https://www.reya.com.br) | Minha marca de tecnologia. O site reúne notícias do setor com link para a fonte, materiais grátis, o livro *Manual CLAUDE* e o curso em vídeo *Claude na Prática*. | HTML · CSS · JavaScript · Cloudflare Pages |
+| [**Reya Corporate**](https://www.reya.com.br/) | Minha marca de tecnologia. O site reúne notícias do setor com link para a fonte, materiais grátis, o livro *Manual CLAUDE* e o curso em vídeo *Claude na Prática*. | HTML · CSS · JavaScript · Cloudflare Pages |
 | [**Engenharia de Dados com o Método Data Reya**](https://github.com/WarleySousa/engenharia-de-dados-reya-codigo) | Código, testes e saídas gravadas dos capítulos do meu livro, com dados fictícios: modelagem, pipelines, orquestração e nuvem. | Python · PostgreSQL · BigQuery · dbt · Docker |
 | [**Traduzindo-Antigravity-PTBR**](https://github.com/WarleySousa/Traduzindo-Antigravity-PTBR) | Tradução para PT-BR do aplicativo Google Antigravity (Windows): instalador com backup verificado por hash, restauração exata do original e tradução da interface em tempo real, com mais de 3.000 textos. | JavaScript · Node.js · Electron |
 | [**sql-data-modeling**](https://github.com/WarleySousa/sql-data-modeling) | Estudos de modelagem relacional: criação de tabelas, integridade referencial, junções e agrupamentos. | SQL · MySQL |
