@@ -18,7 +18,7 @@ Da gestão pública eu trago o que costuma faltar em projetos de dados: entender
 
 | Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
-| [**REYA Corporate Connect**](https://www.reya.com.br) | Plataforma de comunicação empresarial da minha marca REYA: mensagens diretas e canais por setor, cadastro com aprovação do administrador e permissões por equipe, com integração ao Google Agenda em desenvolvimento. Em produção na nuvem, com deploy automático. *Código privado.* | Python · FastAPI · PostgreSQL · Docker · Azure · React |
+| [**REYA**](https://www.reya.com.br) | Minha marca de tecnologia. O site reúne notícias do setor com link para a fonte, materiais grátis, o livro *Manual CLAUDE* e o curso em vídeo *Claude na Prática*. | HTML · CSS · JavaScript · Cloudflare Pages |
 | [**Engenharia de Dados com o Método Data Reya**](https://github.com/WarleySousa/engenharia-de-dados-reya-codigo) | Código, testes e saídas gravadas dos capítulos do meu livro, com dados fictícios: modelagem, pipelines, orquestração e nuvem. | Python · PostgreSQL · BigQuery · dbt · Docker |
 | [**Traduzindo-Antigravity-PTBR**](https://github.com/WarleySousa/Traduzindo-Antigravity-PTBR) | Tradução para PT-BR do aplicativo Google Antigravity (Windows): instalador com backup verificado por hash, restauração exata do original e tradução da interface em tempo real, com mais de 3.000 textos. | JavaScript · Node.js · Electron |
 | [**sql-data-modeling**](https://github.com/WarleySousa/sql-data-modeling) | Estudos de modelagem relacional: criação de tabelas, integridade referencial, junções e agrupamentos. | SQL · MySQL |
@@ -41,7 +41,7 @@ Da gestão pública eu trago o que costuma faltar em projetos de dados: entender
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-**Back-end, nuvem e entrega** (usados no REYA)
+**Back-end, nuvem e entrega**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
@@ -62,7 +62,7 @@ Também tenho base em C e Java, da graduação.
 
 **Python Developer focused on Data** at **Syngular ID** · Python · SQL · PostgreSQL — Formiga, MG, Brazil.
 
-After 12 years in the public sector, 3 of them in management, I moved into software engineering. I currently work as a **Python developer focused on data at Syngular ID**. On the side, I build systems through my own company, where I created the **[REYA](https://www.reya.com.br)** brand — a business communication platform running in production on Azure (FastAPI, PostgreSQL, Docker, React). My focus is **data engineering**: relational modeling, Python automation and data pipelines. The code for my data engineering book is open in [engenharia-de-dados-reya-codigo](https://github.com/WarleySousa/engenharia-de-dados-reya-codigo).
+After 12 years in the public sector, 3 of them in management, I moved into software engineering. I currently work as a **Python developer focused on data at Syngular ID**. On the side, I build systems through my own company, where I created the **[REYA](https://www.reya.com.br)** brand — a technology brand whose website brings industry news with sources, free materials, the book *Manual CLAUDE* and the video course *Claude na Prática* (both in Portuguese). My focus is **data engineering**: relational modeling, Python automation and data pipelines. The code for my data engineering book is open in [engenharia-de-dados-reya-codigo](https://github.com/WarleySousa/engenharia-de-dados-reya-codigo).
 
 **Education:** Software Engineering degree · Postgraduate studies in Artificial Intelligence (in progress).
 
